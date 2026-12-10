@@ -1,0 +1,53 @@
+{
+  "model": "char_word",
+  "weight": 0.8,
+  "inner_decoy_gate_met": true,
+  "text_candidates": [
+    {
+      "model": "char",
+      "macro_f1": 0.5144090973277705
+    },
+    {
+      "model": "char_word",
+      "macro_f1": 0.5238247961909146
+    }
+  ],
+  "fusion_candidates": [
+    {
+      "weight": 0.05,
+      "macro_f1": 0.5251101887002736,
+      "significant_checks": 4,
+      "mean_real_accuracy_gain": 0.0011098926660685793
+    },
+    {
+      "weight": 0.1,
+      "macro_f1": 0.5257969529178935,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.0017944372445419133
+    },
+    {
+      "weight": 0.2,
+      "macro_f1": 0.5277239665510087,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.00334297012594289
+    },
+    {
+      "weight": 0.4,
+      "macro_f1": 0.5299312138675217,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.007895523875984401
+    },
+    {
+      "weight": 0.8,
+      "macro_f1": 0.5322562790996009,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.019074203303093774
+    },
+    {
+      "weight": 1.6,
+      "macro_f1": 0.5156373426514792,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.03917854650583195
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "signature": {
+    "dataset_revision": "290e1979614985eb0338084616b00beabce637e7",
+    "profile": "focus",
+    "seed": 42,
+    "text_id": "Davlan/afro-xlmr-base",
+    "text_revision": "25f27299c247a6b73a767bd82d12444138b19337",
+    "max_length": 128,
+    "fit_artworks": "88ae1ac08c1b1ae854a981fd2914562b866e4b4fba19ca81b72c9c55753fd22a",
+    "tune_artworks": "cd96658e271975a903fd3741f01746287fbedd26473fc7bcfe6c618169ace3ce",
+    "epochs": 8,
+    "micro_batch": 12,
+    "gradient_accumulation": 4
+  },
+  "origin": "decoy-aware-focus-afro-20261209-045251",
+  "best_checkpoint": "/content/st1_gpu_runs/decoy-aware-focus-afro-20261209-045251/text_checkpoints/checkpoint-1864",
+  "best_metric": 0.5341796739684762
+}

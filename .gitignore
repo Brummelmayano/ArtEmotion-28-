@@ -1,0 +1,40 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Local datasets, runtime state and weights
+/.local/
+/artemotion_dataset/
+/artemotion_evaluation/
+/artemotion-data-*/
+/cache/
+/st1_gpu_runs/
+/st1-clip-*.npz
+*.onnx
+*.safetensors
+*.pt
+*.ckpt
+*.pending
+*.pending.npz
+
+# Row-level evidence and challenge submissions
+/results/**/validation_predictions.csv
+/results/**/official_validation_predictions.csv
+/results/**/changed_predictions.csv
+/results/**/paired_predictions.csv
+/results/**/focus_examples.csv
+/results/**/*.zip
+/results/evaluation/
+
+# Rendered copies of the paper and research figures
+/docs/SYSTEM_PAPER_DRAFT.docx
+/results/**/figures/*.pdf
+
+.DS_Store

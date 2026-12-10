@@ -1,0 +1,17 @@
+{
+  "dataset_commit": "290e1979614985eb0338084616b00beabce637e7",
+  "clip_onnx_sha256": "0ab0c1b3ace708e539633af1744d5a95247fe4e14d3e08ff197ef82a6cb9bd93",
+  "encoder": "Xenova/clip-vit-base-patch32",
+  "device": "CPU",
+  "onnx_threads": 3,
+  "training_blas_threads": 2,
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pillow": "10.2.0",
+    "onnxruntime": "1.32.0"
+  }
+}

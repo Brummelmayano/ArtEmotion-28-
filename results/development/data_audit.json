@@ -1,0 +1,29 @@
+{
+  "training_rows": 152447,
+  "validation_rows": 8057,
+  "training_labels": {
+    "contentment": 49702,
+    "excitement": 19735,
+    "sadness": 19673,
+    "awe": 18998,
+    "amusement": 16723,
+    "fear": 14109,
+    "disgust": 10074,
+    "anger": 3433
+  },
+  "validation_painting_language_groups_with_multiple_captions": 1892,
+  "validation_groups_with_multiple_emotion_labels": 1705,
+  "validation_rows_with_same_normalized_caption_and_language_in_train": 175,
+  "focus": {
+    "Swahili": {
+      "train_rows": 6942,
+      "val_rows": 372,
+      "recurring_caption_rows": 0
+    },
+    "Hausa": {
+      "train_rows": 6975,
+      "val_rows": 363,
+      "recurring_caption_rows": 1
+    }
+  }
+}

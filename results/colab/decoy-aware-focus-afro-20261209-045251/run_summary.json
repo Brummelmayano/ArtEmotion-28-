@@ -1,0 +1,39 @@
+{
+  "profile": "focus",
+  "backbone": "Davlan/afro-xlmr-base",
+  "backbone_revision": "25f27299c247a6b73a767bd82d12444138b19337",
+  "vision_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "dataset_revision": "290e1979614985eb0338084616b00beabce637e7",
+  "seed": 42,
+  "fit_rows": 11157,
+  "inner_tune_rows": 2760,
+  "validation_rows": 735,
+  "batch": 12,
+  "gradient_accumulation": 4,
+  "text_max_epochs": 8,
+  "text_inner_macro_f1": 0.5341796739684762,
+  "text_best_checkpoint": "/content/st1_gpu_runs/decoy-aware-focus-afro-20261209-045251/text_checkpoints/checkpoint-1864",
+  "visual_best_inner_macro_f1": 0.5528687247129831,
+  "weight": 0.75,
+  "inner_gate": true,
+  "validation_local_decoy_passes": 0,
+  "validation_gate": false,
+  "candidate_eligible": false,
+  "evaluated_weight_role": "inner_selected",
+  "text_origin": "decoy-aware-focus-afro-20261209-045251",
+  "decoy_loss_weight": 0.25,
+  "decoy_margin_nats": 0.2,
+  "neutral_image_macro_f1": 0.5684561368922658,
+  "macro_f1": {
+    "majority": 0.06396311475409835,
+    "text_only": 0.5550388253085832,
+    "multimodal": 0.5675700809298121
+  },
+  "accuracy": {
+    "majority": 0.3442176870748299,
+    "text_only": 0.6340136054421769,
+    "multimodal": 0.6272108843537415
+  },
+  "gpu": "Tesla T4",
+  "torch_version": "2.14.1+cu130"
+}

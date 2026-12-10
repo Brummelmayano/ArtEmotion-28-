@@ -1,0 +1,84 @@
+{
+  "dataset_revision": "290e1979614985eb0338084616b00beabce637e7",
+  "image_cache_revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+  "gpu_run": "focus-afro-20261208-183024",
+  "gpu_backbone_revision": "25f27299c247a6b73a767bd82d12444138b19337",
+  "languages": [
+    "Swahili",
+    "Hausa"
+  ],
+  "seed": 42,
+  "scikit_learn_version": "1.9.1",
+  "split_sizes": {
+    "fit": {
+      "rows": 11157,
+      "paintings": 1216
+    },
+    "tune": {
+      "rows": 2760,
+      "paintings": 304
+    },
+    "validation": {
+      "rows": 735,
+      "paintings": 80
+    }
+  },
+  "cpu_text_model": "char_word",
+  "cpu_visual_weight": 1.6,
+  "cpu_inner_decoy_gate": true,
+  "cpu_text_candidates": [
+    {
+      "model": "char",
+      "macro_f1": 0.49885013944425327
+    },
+    {
+      "model": "char_word",
+      "macro_f1": 0.5103366057176815
+    }
+  ],
+  "cpu_fusion_candidates": [
+    {
+      "weight": 0.05,
+      "macro_f1": 0.5112195724622288,
+      "significant_checks": 0,
+      "mean_real_accuracy_gain": 0.0005072463768115876
+    },
+    {
+      "weight": 0.1,
+      "macro_f1": 0.5123198658365327,
+      "significant_checks": 0,
+      "mean_real_accuracy_gain": 0.0006521739130434634
+    },
+    {
+      "weight": 0.2,
+      "macro_f1": 0.5142511392073535,
+      "significant_checks": 1,
+      "mean_real_accuracy_gain": 0.003260869565217428
+    },
+    {
+      "weight": 0.4,
+      "macro_f1": 0.5160805934033212,
+      "significant_checks": 3,
+      "mean_real_accuracy_gain": 0.005652173913043512
+    },
+    {
+      "weight": 0.8,
+      "macro_f1": 0.5179294113879683,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.009130434782608643
+    },
+    {
+      "weight": 1.6,
+      "macro_f1": 0.5181029594893993,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.015579710144927494
+    }
+  ],
+  "cpu_seed_42_decoy_cluster_interval": {
+    "seed": 42,
+    "accuracy_delta": 0.0163265306122449,
+    "ci_low": -0.0013988476312419974,
+    "ci_high": 0.035375354501473624
+  },
+  "bootstrap_draws": 3000
+}

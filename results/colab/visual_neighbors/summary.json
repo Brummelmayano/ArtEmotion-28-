@@ -1,0 +1,19 @@
+{
+  "fit_rows": 11157,
+  "tune_rows": 2760,
+  "validation_rows": 735,
+  "candidate": {
+    "neighbors": 48,
+    "weight": 0.4,
+    "inner_macro_f1": 0.5254378505094679,
+    "inner_decoy_passes": 5
+  },
+  "inner_gate": true,
+  "text_macro_f1": 0.5243753628441615,
+  "fusion_macro_f1": 0.5210306252622037,
+  "fusion_by_language": {
+    "Hausa": 0.48577989287431417,
+    "Swahili": 0.5562813576500932
+  },
+  "decoy_passes": 0
+}

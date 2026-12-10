@@ -1,0 +1,75 @@
+{
+  "model": "char_word",
+  "weight": 0.8,
+  "inner_decoy_gate_met": true,
+  "text_candidates": [
+    {
+      "model": "char",
+      "macro_f1": 0.5144090973277705
+    },
+    {
+      "model": "char_word",
+      "macro_f1": 0.5238247961909146
+    }
+  ],
+  "fusion_candidates": [
+    {
+      "weight": 0.05,
+      "macro_f1": 0.5251101887002736,
+      "significant_checks": 4,
+      "mean_real_accuracy_gain": 0.0011098926660685793
+    },
+    {
+      "weight": 0.1,
+      "macro_f1": 0.5257969529178935,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.0017944372445419133
+    },
+    {
+      "weight": 0.2,
+      "macro_f1": 0.5277239665510087,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.00334297012594289
+    },
+    {
+      "weight": 0.4,
+      "macro_f1": 0.5299312138675217,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.007895523875984401
+    },
+    {
+      "weight": 0.8,
+      "macro_f1": 0.5322562790996009,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.019074203303093774
+    },
+    {
+      "weight": 1.6,
+      "macro_f1": 0.5156373426514792,
+      "significant_checks": 5,
+      "mean_real_accuracy_gain": 0.03917854650583195
+    }
+  ],
+  "train_rows": 152447,
+  "validation_rows": 8057,
+  "train_paintings": 1572,
+  "validation_paintings": 86,
+  "languages": 28,
+  "archive_rows_per_csv": 16114,
+  "validation_macro_f1": {
+    "text_only": 0.5319118025800285,
+    "image_only": 0.20255207533871297,
+    "late_fusion": 0.5365150853808139,
+    "char_reference": 0.5325605144895984
+  },
+  "focus_languages": [
+    "Swahili",
+    "Hausa"
+  ],
+  "encoder_revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+  "dataset_revision": "290e1979614985eb0338084616b00beabce637e7",
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "seconds": null,
+  "provenance": "Validation metrics and predictions from the original completed fits. Inner selection details recovered by repeating only the training-split selection after a JSON serialization error."
+}
