@@ -27,6 +27,16 @@ All four systems use the same 11,157 training captions, 2,760 validation caption
 
 ![Macro-F1 by language on the same held-out captions](results/colab/audit/figures/focus_macro_f1.png)
 
+### AfroXLMR + CLIP results by language
+
+| Held-out language | Captions | Text-only Macro-F1 | Multimodal Macro-F1 | Change |
+| --- | ---: | ---: | ---: | ---: |
+| Swahili | 372 | 60.60% | **63.84%** | +3.24 pp |
+| Hausa | 363 | 50.41% | **50.55%** | +0.15 pp |
+| Two-language macro-average | 735 | 55.50% | **57.20%** | +1.69 pp |
+
+These course results come from the original AfroXLMR pilot on 80 held-out paintings. The 95% paired painting-cluster interval for the two-language gain was −1.52 to +5.32 percentage points. The pilot passed one of five local artwork-swap checks. Codabench reports a per-language breakdown for complete submissions, which require text-only and multimodal labels for every input ID. [Audited metrics](results/colab/audit/metrics.csv) · [Task submission format](https://github.com/artemotion-28/artemotion-28#submission-format)
+
 ## Notebooks and documents
 
 | Open | What it covers |
